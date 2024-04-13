@@ -27,3 +27,5 @@
 10. Delete the ID0 from the current `Nintendo 3DS` folder
 11. Move the true ID0 folder from the `BACKUP_Nintendo 3DS` folder to the Nintendo 3DS folder
 12. If it exists, move the Private folder from the `BACKUP_Nintendo 3DS folder` to the `Nintendo 3DS` folder
+
+If you want to you can look at the [Extras](https://github.com/LiamMGit/PretendoBadgeLostGuide/wiki/Extras)
