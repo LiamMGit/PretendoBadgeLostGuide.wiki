@@ -9,8 +9,9 @@
 9. Go to File > Open Data, then choose the folder where BadgeData.dat and BadgeMngFile.dat are. (They are located at `sd:/3ds/SimpleBadgeInjector/Dumped`)
 10. Replace the NNID value with the one you made a note of in SBI earlier.
 11. Select Save As to save the modified file separately from the backup.
-12. Put your SD card back into your 3DS and go back into SBI
-13. Inject your modified badge data files.
+12. Put your modified badge data filed into `sd:/3ds/SimpleBadgeInjector`
+13. Put your SD card back into your 3DS and go back into SBI
+14. Inject your modified badge data files.
 
 ### If you encounter any errors, restore your backed up badge data through SBI. Injecting badges while using Pretendo Network will make them disappear when swapping back to Nintendo Network, and vice versa.
 
