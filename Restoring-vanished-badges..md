@@ -6,7 +6,7 @@
 6. Still inside SBI, choose the option to dump your badge data files.
 7. Turn off your 3DS and remove the SD card. Insert your SD card into your PC.
 8. Download and open [Advanced Badge Editor](https://github.com/AntiMach/advanced-badge-editor/releases/latest).
-9. Go to File > Open Data, then choose the folder where BadgeData.dat and BadgeMngFile.dat are.
+9. Go to File > Open Data, then choose the folder where BadgeData.dat and BadgeMngFile.dat are. (They are located at `sd:/3ds/SimpleBadgeInjector/Dumped`)
 10. Replace the NNID value with the one you made a note of in SBI earlier.
 11. Select Save As to save the modified file separately from the backup.
 12. Put your SD card back into your 3DS and go back into SBI
