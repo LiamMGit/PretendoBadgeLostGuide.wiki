@@ -28,7 +28,3 @@
 10. Delete the ID0 from the current `Nintendo 3DS` folder
 11. Move the true ID0 folder from the `BACKUP_Nintendo 3DS` folder to the Nintendo 3DS folder
 12. If it exists, move the Private folder from the `BACKUP_Nintendo 3DS folder` to the `Nintendo 3DS` folder
-
-Use if your badges are fully deleted permanently, and you want badges.
-
-https://gbatemp.net/threads/get-any-official-badges-without-other-users-data.476300
