@@ -15,15 +15,15 @@
 ### If you encounter any errors, restore your backed up badge data through SBI. Injecting badges while using Pretendo Network will make them disappear when swapping back to Nintendo Network, and vice versa.
 
 ## If you have 2 ID0's please follow this guide.
-Rename Nintendo 3DS to `BACKUP_Nintendo 3DS`
-Insert your SD card into your console and power it on
-Wait your the console to generate SD card data
-Your applications will have disappeared. This is normal and will be resolved shortly
-Power off the console and insert your SD card into your computer
-You should now have a newly created Nintendo 3DS folder in addition to your existing renamed `BACKUP_Nintendo 3DS` folder
-Determine the correct ID0 (32-character folder) in the newly created `Nintendo 3DS` folder.
-Write down the first few characters of the folder you see
-This is your true ID0, which we will keep in the real Nintendo 3DS folder
-Delete the ID0 from the current `Nintendo 3DS` folder
-Move the true ID0 folder from the `BACKUP_Nintendo 3DS` folder to the Nintendo 3DS folder
-If it exists, move the Private folder from the `BACKUP_Nintendo 3DS folder` to the `Nintendo 3DS` folder
+1. Rename Nintendo 3DS to `BACKUP_Nintendo 3DS`
+2. Insert your SD card into your console and power it on
+3. Wait your the console to generate SD card data
+4. Your applications will have disappeared. This is normal and will be resolved shortly
+5. Power off the console and insert your SD card into your computer
+6. You should now have a newly created Nintendo 3DS folder in addition to your existing renamed `BACKUP_Nintendo 3DS` folder
+7. Determine the correct ID0 (32-character folder) in the newly created `Nintendo 3DS` folder.
+8. Write down the first few characters of the folder you see
+9. This is your true ID0, which we will keep in the real Nintendo 3DS folder
+10. Delete the ID0 from the current `Nintendo 3DS` folder
+11. Move the true ID0 folder from the `BACKUP_Nintendo 3DS` folder to the Nintendo 3DS folder
+12. If it exists, move the Private folder from the `BACKUP_Nintendo 3DS folder` to the `Nintendo 3DS` folder
