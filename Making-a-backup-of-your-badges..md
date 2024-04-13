@@ -5,4 +5,4 @@
 2. Copy the folder
 3. Paste it somewhere safe (such as uploading it to google drive)
 
-You have backed up your badges. If your badges have gotten deleted, go to the [next page.](https://github.com/LiamMGit/PretendoBadgeLostGuide/wiki/Restoring-deleted-badges.)
+You have backed up your badges. If your badges have gotten deleted, go to the [next page.](https://github.com/LiamMGit/PretendoBadgeLostGuide/wiki/Check-if-your-badges-have-been-deleted-FULLY.)
