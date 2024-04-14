@@ -1,7 +1,7 @@
 1. Insert your SD Card into your PC.
 2. Download [Simple Badge Injector](https://github.com/AntiMach/simple-badge-injector/releases/latest).
 3. Insert your SD Card into your console.
-4. Use Nimbus to switch to Pretendo.
+4. Use Nimbus to switch to Pretendo if you are Nintendo Network.
 5. Open Simple Badge Injector and make a note of the "Nintendo Network ID" value.
 6. Still inside SBI, choose the option to dump your badge data files.
 7. Turn off your 3DS and remove the SD card. Insert your SD card into your PC.
