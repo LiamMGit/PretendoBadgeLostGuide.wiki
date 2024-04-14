@@ -7,11 +7,12 @@
 7. Turn off your 3DS and remove the SD card. Insert your SD card into your PC.
 8. Download and open [Advanced Badge Editor](https://github.com/AntiMach/advanced-badge-editor/releases/latest).
 9. Go to File > Open Data, then choose the folder where BadgeData.dat and BadgeMngFile.dat are. (They are located at `sd:/3ds/SimpleBadgeInjector/Dumped`)
-10. Replace the NNID value with the one you made a note of in SBI earlier.
-11. Select File > Save Data to save the modified file separately from the backup.
-12. Put your modified badge data filed into `sd:/3ds/SimpleBadgeInjector`
-13. Put your SD card back into your 3DS and go back into SBI
-14. Inject your modified badge data files.
+10. Check the right side of the window, and check if there is any badge data, if there is not any, your badge data may corrupted, restore a backup or do the [AllBadge guide]()
+11. Replace the NNID value with the one you made a note of in SBI earlier.
+12. Select File > Save Data to save the modified file separately from the backup.
+13. Put your modified badge data filed into `sd:/3ds/SimpleBadgeInjector`
+14. Put your SD card back into your 3DS and go back into SBI
+15. Inject your modified badge data files.
 
 ### If you encounter any errors, restore your backed up badge data through SBI. Injecting badges while using Pretendo Network will make them disappear when swapping back to Nintendo Network, and vice versa.
 
